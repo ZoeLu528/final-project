@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Transmission</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="disease-page">
+    <header class="site-header">
+        <div class="container">
+        <h1 class="site-title">Defenses Against Disease - Human Immune System</h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./vaccine.html">Vaccines</a></li>
+                <li><a href="./disease-control.html">Disease Control</a></li>
+            </ul>
+        </nav>
+    </div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <div class="col">
+            <h2>Pathogen Spread</h2>
+            <p>Multiple factors affect how diseases spread, including population density, immunity, and pathogen characteristics.</p>
+            <ul>
+                <li>airborne transmission – very small dry and wet particles that stay in the air for long periods of time allowing airborne contamination even after the departure of the host. Particle size < 5 μm.</li>
+                <li>droplet transmission – small and usually wet particles that stay in the air for a short period of time. Contamination usually occurs in the presence of the host. Particle size > 5 μm.</li>
+                <li>direct physical contact – touching an infected individual, including sexual contact</li>
+                <li>indirect physical contact – usually by touching a contaminated surface, including soil (fomite)</li>
+                <li>fecal–oral transmission – usually from unwashed hands, contaminated food or water sources due to lack of sanitation and hygiene, an important transmission route in pediatrics, veterinary medicine and developing countries.</li>
+                <li>via contaminated hypodermic needles or blood products</li>
+            </ul>
+            <figure class="diagram">
+            <img 
+            src="./images/virus.jpg" 
+            srcset="./images/virus-2x.jpg 2x" 
+            width="600" 
+            height="600"
+            alt="Graph showing the virus" />
+
+            <img 
+            src="./images/cycle.jpg" 
+            srcset="./images/cycle-2x.jpg 2x" 
+            width="600" 
+            height="600"
+            alt="Graph showing the transmission cycle" />
+
+            </figure>
+        </div>
+
+        <aside class="col-sidebar">
+            <h2>Test Your Knowledge</h2>
+            
+            <form action="https://formspree.io/f/xzznkgjo" method="POST" enctype="multipart/form-data">
+                <label for="q1">Which method is best for controlling a pandemic?</label><br>
+                <select id="q1" name="q1" required>
+                    <option value="">-- Select --</option>
+                    <option value="testing">Testing and contact tracing with quarantine</option>
+                    <option value="herd">Herd immunity only</option>
+                    <option value="vaccines">Vaccines only</option>
+                </select><br><br>
+
+                <label for="concern">What are some other methods you know?</label><br>
+            <textarea id="method" name="method" rows="5" placeholder="Write your thoughts here..." required></textarea><br><br>
+
+            <input type="submit" value="Submit">
+            </form>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Created by Zoe — 2025 Immune Education</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

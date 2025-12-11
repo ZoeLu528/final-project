@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Immune System and Vaccine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="home-page">
+    <header class="site-header">
+        <div class="container">
+        <h1 class="site-title">Defenses Against Disease - Human Immune System</h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./vaccine.html">Vaccines</a></li>
+                <li><a href="./disease-control.html">Disease Control</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+
+    <main class="container" id="main">
+    <article class="images">
+      <figure class="figure">
+        <img src="images/human.jpg" 
+       srcset="images/human-2x.jpg 2x" 
+       width="800" height="600" 
+       alt="Human's immune system">
+
+        <img src="images/fight.jpg" 
+       srcset="images/fight-2x.jpg 2x" 
+       width="800" height="600" 
+       alt="Fighting against virus">
+
+        <img src="images/immune-system.jpg" 
+       srcset="images/immune-system-2x.jpg 2x" 
+       width="800" height="600" 
+       alt="The diagram of immune system">
+
+      </figure>
+
+        <section class="intro">
+            <div class="col">
+            <h2>The Immune System</h2>
+            <p>The human immune system protects the body from pathogens through innate and adaptive immunity. The complement system helps destroy foreign cells and signals immune responses.</p>
+
+            <h3 id="adaptive-immune-response">Defenses against infection: steps in the adaptive immune response</h3>
+            <ol>
+                <li>Antigens are presented by infected cells (APCs, antigen presenting cells) e.g. macrophages, dendritic cells</li>
+                <li>B cells or T cells recognize the antigens. Antibodies (Abs) are on the surface of B cells. T-cell receptors (TCRs) are on the surface of T cells. Specificity due to highly variable regions of Abs and TCRs. T cells mature in thymus, those recognizing "self" are selected against.</li>
+                <li>Cells are activated to undergo mitosis. T cell clones differentiate into memory T cells, killer cells, helper cells,... B cell clones differentiate into memory B cells and plasma cells that produce antibodies.</li>
+                    
+            </ol>
+            </div>
+
+            <aside class="col-sidebar">
+            <h4>Quick Facts</h4>
+            <button id="highlightButton">Highlight</button>
+            <ul>
+                <li>Innate immunity acts immediately.</li>
+                <li>Adaptive immunity develops memory for future protection.</li>
+                <li>Disorders can occur due to allergies, autoimmunity, or genetic factors.</li>
+            </ul>
+            <a href="#adaptive-immune-response">Jump to Adaptive Immune Response</a>
+            </aside>
+        </section>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+         <div>
+        <p>Created by Zoe — 2025 Immune Education</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

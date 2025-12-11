@@ -1,0 +1,307 @@
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("./fonts/BebasNeue-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Comic Neue";
+  src: url("./fonts/ComicNeue-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("./fonts/PlayfairDisplay-VariableFont_wght.ttf") format("truetype");
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Satisfy";
+  src: url("./fonts/Satisfy-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Story Script";
+  src: url("./fonts/StoryScript-Regular.ttf") format("truetype");
+
+}
+
+@font-face {
+  font-family: "Work Sans";
+  src: url("./fonts/WorkSans-VariableFont_wght.ttf") format("truetype");
+}
+
+
+body {
+  margin: 0 10% 10% 10%;
+  font-family: "Work Sans";
+  color: #2e3d24;
+  line-height: 1.45;
+  background-color: #f4faf3;
+}
+
+
+h2, h3 {
+  font-family: "Bebas Neue";
+  font-size: 35px;
+  margin-top: 1em;
+  color: #3b633e;
+
+}
+
+
+.site-header {
+  background: #4a7a4f;
+  color: white;
+  padding: 0.5em 0;
+}
+
+.site-title {
+  margin-left: 10px;
+  font-size: 50px;
+  color: #eaf2e4;
+  font-family: "Satisfy";
+}
+
+.main-nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.main-nav a {
+  color: white;
+  margin: 0 0.5em;
+  padding: 0.2em 0.6em;
+  text-decoration: none;
+  font-family: "Story Script";
+  font-size: 23px;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+
+}
+
+.main-nav a:hover {
+  background: #a8d5a2;
+  text-decoration: underline;
+}
+
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5em;
+}
+
+.col {
+  font-family: "Work Sans";
+  font-size: 17px;
+}
+
+.col ol {
+  padding-left: 1.2em;
+  font-size: 17px;
+}
+
+.col-sidebar {
+  background: #e6f1e8;
+  margin-bottom: 1em;
+  margin-top: 1em;
+  padding: 1em;
+  border-radius: 10px;
+  font-family: "Playfair Display";
+
+}
+
+.col-sidebar h4 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 30px;
+  margin-top: 0;
+}
+
+.container2 .col{
+  background: #e6f1e8;
+  padding: 1em;
+  border-radius: 8px;
+  font-family: "Work Sans";
+  color: #2e3d24;
+
+}
+
+.container2 article {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin: 2em auto;
+}
+
+figure {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  background: #d8ead8;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.site-footer {
+  background: #4a7a4f;
+  color: white;
+  text-align: center;
+  padding: 1em;
+  font-size: 0.9em;
+  font-family: "Satisfy";
+}
+
+@media (min-width: 768px) {
+
+  .main-nav ul {
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+
+  .intro {
+    grid-template-columns: 2fr 1fr;
+  }
+
+
+  .container2 article {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+
+
+  .figure {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .diagram {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+
+}
+
+
+@media (min-width: 992px) {
+
+  .container2 article {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+
+
+  .figure {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .diagram {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+  background: #e6f1e8;
+  padding: 1em;
+  border-radius: 8px;
+  font-family: "Comic Neue";
+  margin-bottom: 2em;
+}
+
+label {
+  font-weight: bold;
+  font-family: "Comic Neue";
+}
+
+select,
+textarea,
+input[type="file"],
+input[type="submit"] {
+  font-family: "Comic Neue";
+  font-size: 1em;
+  padding: 0.5em;
+  border-radius: 6px;
+  border: 1px solid #aacaa0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input[type="submit"] {
+  background-color: #4a7a4f;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #6aa969;
+}
+
+
+.media-section {
+  background: #e6f1e8;
+  display: flex;
+  flex-direction: column;
+  padding: 1em;
+  border-radius: 8px;
+  margin-top: 1.5em;
+  margin-bottom: 2em;
+  text-align: center;
+  align-items: center;
+}
+
+
+video{
+  width: 100%;
+  max-width: 100%;
+  display: block;
+  border-radius: 6px;
+  margin-top: 0.5em;
+}
+
+@media (min-width: 768px) {
+
+  video{
+    max-width: 90%;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 1.5em;
+  }
+  
+}
+
+@media (min-width: 992px) {
+
+  video{
+    max-width: 90%;
+  }
+
+  nav {
+    gap: 2em;
+  }
+}
